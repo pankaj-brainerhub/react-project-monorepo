@@ -12,13 +12,6 @@ const Dashboard = () => {
             </CCardHeader>
             <CCardBody>
               <h4>Welcome!</h4>
-              <p className="mb-0">
-                Your CoreUI React application has been set up successfully.
-              </p>
-              <p className="mt-3 mb-0">
-                Start building your dashboard by adding cards, charts, tables, and data from
-                your Laravel APIs.
-              </p>
             </CCardBody>
           </CCard>
         </CCol>
